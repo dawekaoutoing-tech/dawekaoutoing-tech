@@ -10,4 +10,4 @@ Ma formation en systèmes embarqués m’a donné le goût de travailler à l’
 
 Je recherche un **stage de six mois à partir de février 2027**, en vision par ordinateur, traitement d’image ou robotique. J’aimerais rejoindre une équipe où je pourrai contribuer au développement et à l’évaluation d’algorithmes de perception. Je suis mobile dans toute la France.
 
-[Me contacter sur LinkedIn](https://www.linkedin.com/in/dawe-kaoutoing-frank-emmanuel-23b57221a)
+[Me contacter sur LinkedIn](https://www.linkedin.com/in/dawefrank)
